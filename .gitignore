@@ -1,0 +1,7 @@
+.venv/
+venv312/
+dataset/
+model.pth
+history.csv
+__pycache__/
+.env
